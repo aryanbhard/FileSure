@@ -98,7 +98,7 @@ export function DataHandling({ data }: DataHandlingProps) {
         ))}
       </div>
 
-      <div className="table-wrap" role="region" aria-label="Data handling audit table">
+      <div className="table-wrap" role="region" aria-label="Data handling audit table" tabIndex={0}>
         <table className="data-table">
           <thead>
             <tr>

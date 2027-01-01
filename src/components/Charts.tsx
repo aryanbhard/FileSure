@@ -492,7 +492,7 @@ export function Charts({ data }: ChartsProps) {
         </span>
       </div>
 
-      <div className="table-wrap" role="region" aria-label="Year-by-year financial table alternative">
+      <div className="table-wrap" role="region" aria-label="Year-by-year financial table alternative" tabIndex={0}>
         <table className="data-table">
           <thead>
             <tr>
